@@ -4,7 +4,7 @@ const config = require("../config/env");
 const connectDB = async (uri = config.MONGO_URI) => {
   try {
     await mongoose.connect(uri);
-    console.log("MongoDB connected successfully to:", uri);
+    console.log("MongoDB connected successfully.");
     return true;
   } catch (err) {
     console.error("Error connecting to MongoDB:", err.message);
